@@ -1,0 +1,2260 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.wrapper{
+    background-color: #fffdfa;
+}
+
+.header{
+    display: block;
+    width: 100%; 
+    background-color: #fffdfa;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.header h1{
+    font-size: 3em;
+    padding: 1em 0;
+    color: #39c0ff;
+}
+
+#menu-toggle, .header .toggle-label{
+    display: none;
+}
+
+nav{
+    width: 100%;
+    padding: 0.5em;
+    background-color: #fffdfa;
+    box-shadow: 1px 0px 4px rgba(0, 0, 0, 0.2);
+}
+
+nav ul{
+    display: block;
+    list-style: none; 
+    padding: 0.5em;
+    text-align: center;
+}
+
+nav ul li{
+    width: auto;
+    display: inline-block; 
+    position: relative;
+    padding: 0.5em 2.1em;
+}
+
+nav ul li a{
+    text-decoration: none; 
+    color: #444; 
+    font-size: 1.1em;
+    font-weight: 500;   
+}
+
+nav ul li:hover{
+    background-color: #f0f0f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+nav form{
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    padding: 0.5em;
+}
+
+nav form label{
+    display: inline-block;
+    margin: 0;
+    text-align: left;
+    color: #333;
+    text-transform: capitalize;
+}
+
+nav input[type="text"], nav input[type="password"]{
+    font-size:1.1em;
+    margin: .5em; 
+    padding: 0 .5em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.2em;
+    width: 20%;
+}
+
+nav select{
+    font-size: 1.1em;
+    margin: 0.5em; 
+    padding: 0 .5em; 
+    border: 1px solid #b9b9b9; 
+    border-radius: 0.2em;
+    width: 15%;
+    background-color: #ffffff;
+    color: #444;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+nav select:hover, input[type="text"]:hover, input[type="password"]:hover{
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    transform: scale(1.02);
+}
+
+nav input[type="submit"]{
+    font-size: 1.1em;
+    margin: 0.5em; 
+    padding: 0.2em 1em; 
+    background-color: #39c0ff; 
+    color: white; 
+    border: none; 
+    border-radius: 0.3em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+nav input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+.hero{
+    min-height: 70vh;
+    background-image: url('../images/hero-bg.webp');
+    padding: 22vh;
+}
+
+.hero h1{
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+}
+
+.hero p{
+    width: 90%;
+    font-size: 1.5em;
+    color: #fff;
+    text-align: center;
+    margin: 1em auto;
+    padding: 0 2em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+}
+
+.hero a{
+    display: block;
+    width: fit-content;
+    margin: 3em auto;
+    padding: 0.5em 1.5em;
+    background-color: #39c0ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.3em;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.hero a:hover{
+    background-color: #008cff;
+    transform: scale(1.05);
+}
+
+.intro{
+    width: 60%;
+    margin: 2em auto;
+    padding: 3em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+}
+
+.intro h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.intro p{
+    font-size: 1.2em;
+    color: #444;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.services{
+    display: block;
+    width: 70%;
+    margin: 2em auto;
+    padding: 2em 1em;
+    border-top: 1px solid #e4dbd1;
+}
+
+.services h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.service-item{
+    display: inline-block;
+    width: 30%;
+    margin: 0.5em;
+    padding: 1.5em 1em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    vertical-align: top;
+}
+
+.services p{
+    text-align: center;
+}
+
+.service-item img{
+    width: 25%;
+    height: auto;
+}
+.content{
+    min-height: 80vh;
+    padding: 1em; 
+    font-size: 1.2em;
+}
+
+.content h2{
+    font-size: 2em; 
+    color: #2f4c4d; 
+    margin-bottom: 0.5em;
+    text-align: center;
+}
+
+
+/* Trainer Page */
+.trainer-workout{
+    display: block;
+    width: 95%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.trainer-workout h3{
+    font-size: 1.3em; 
+    color: #39c0ff; 
+    margin-bottom: 0.5em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.trainer-workout-left{
+    display: inline-block;
+    width: 30%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.trainer-workout-left form{
+    display: block;
+    width: 100%;
+    margin: 1em auto;
+    padding: 1em 2em;
+    background-color: #ffffff;
+    border-radius: 0.4em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.trainer-workout-left form label{
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #2f4c4d;
+    text-transform: capitalize;
+    text-align: left;
+}
+
+.trainer-workout-left form input,
+.trainer-workout-left form select{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+}
+
+.trainer-workout-left form input[type="submit"]{
+    width: 60%;
+    display: block;
+    background-color: #39c0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0.5em auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.trainer-workout-left form input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+.trainer-workout-right{
+    display: inline-block;
+    width: 65%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.trainer-client-workout{
+    display: block;
+    width: 95%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.trainer-client-workout table{
+    width: 70%; 
+}
+
+.trainer-class-client{
+    display: block;
+    width: 95%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.trainer-class-left{
+    display: inline-block;
+    width: 45%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.trainer-client-right{
+    display: inline-block;
+    width: 45%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.trainer-client-right h4{
+    margin-bottom: 1em;
+}
+
+.trainer-client-right h5{
+    font-size: 1em;
+    margin-bottom: 0.5em;
+    color: #39c0ff;
+}
+
+.viewtable{
+    width: 100%; 
+    border-collapse: collapse; 
+    margin: 1em auto;
+    font-size: 1em;
+    text-align: left;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.viewtable th, .viewtable td{
+    padding: 0.4em;
+    border: 1px solid #b9b9b9;
+}
+
+.viewtable .table-header2{
+    background-color: #4b4b4b;
+    color: #ffffff;
+    font-size: 1em;
+    font-weight: normal;
+}
+
+.viewtable th{
+    background-color: #39c0ff;
+    color: white;
+}
+
+.viewtable tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+/* Admin page */
+
+.admin-dashboard{
+    display: block;
+    width: 95%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.admin-dashboard a, .trainer-workout-right a, .assignator a{
+    max-width: 18vw;
+    display: block;
+    text-align: center;
+    margin: 0.5em auto;
+    padding: 0.5em 1em;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.3em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease;
+}
+
+.admin-dashboard a:hover, .trainer-workout-right a:hover, .assignator a:hover{
+    background-color: #008cff;
+}
+
+.user-creation{
+    display: inline-block;
+    width: 90%;
+    margin: 1em;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.client-creation-left{
+    display: inline-block;
+    width: 45%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.staff-creation-right{
+    display: inline-block;
+    width: 45%;  
+    padding: 1em;
+    vertical-align: top;
+}
+
+.class-creation{
+    display:block;
+    width: 90%;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;   
+}
+
+.workout-creation{
+    display:block;
+    width: 90%;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;   
+}
+
+.assignator{
+    display:block;
+    width: 95%;
+    margin: 1em auto;
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.assign-trainer-left, .assign-client-right{
+    display: inline-block;
+    background-color: #ffffff;
+    width: 45%;
+    margin: 1em;  
+    padding: 1em;
+    border-radius: 0.4em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    vertical-align: top;
+}
+
+.assign-trainer-left form, .assign-client-right form{
+    display: block;
+    width: 100%;
+    margin: 1em auto;
+    padding: 1em 2em;
+}
+
+.assign-trainer-left form label, .assign-client-right form label{
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #2f4c4d;
+    text-align: justify;
+    text-transform: capitalize;
+}
+
+.assign-trainer-left form input,
+.assign-trainer-left form select,
+.assign-client-right form input,
+.assign-client-right form select{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+}
+
+.assign-trainer-left form input[type="submit"],
+.assign-client-right form input[type="submit"]{
+    width: 60%;
+    display: block;
+    background-color: #39c0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0.5em auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.assign-trainer-left form input[type="submit"]:hover,
+.assign-client-right form input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+/* Client page */
+
+.client-dashboard{
+    display: block;
+    width: 95%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.routine-list{
+    display: block;
+    width: 80%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.class-list{
+    display: block;
+    width: 60%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Add user page */
+
+.admin-create{
+    display: block;
+    width: 60%;
+    margin: 1em auto;  
+    padding: 1em;
+    border-radius: 0.4em;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.admin-create button{
+    float:inline-start; 
+    padding: 0.5em 1em;
+    background-color: #000000;
+    color: white;
+    border: none;
+    border-radius: 0.3em;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.admin-create form{
+    width: 80%;
+    text-align: left;
+    margin: 1em auto;
+    padding: 1em 2em;
+    border-radius: 0.4em;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.admin-create form label{
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #2f4c4d;
+    text-transform: capitalize;
+}
+
+.admin-create form input,
+.admin-create form select{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+}
+
+.admin-create form textarea{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+    height: 100px;
+}
+
+.admin-create form input[type="submit"]{
+    width: 30%;
+    display: block;
+    background-color: #39c0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0.5em auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.admin-create form input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+footer{
+    display: block;
+    width: 100%;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 6em;
+    margin: 0 auto;
+}
+
+footer p{
+    margin: 0;
+    font-size: 1em;
+}
+
+footer a{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover{
+    text-decoration: underline;
+    color: yellow;
+}
+
+.footer-links-left{
+    display: inline-block;
+    width: 20%;
+    margin: 1em auto;
+    margin: 0 1em;
+    vertical-align: top;
+    text-align: left;
+}
+
+.footer-center{
+    display: inline-block;
+    width: 30%;
+    margin: 1em auto;
+    margin: 0 1em;
+    vertical-align: top;
+    text-align: center;
+}
+
+.social-media-right{
+    display: inline-block;
+    width: 20%;
+    margin: 1em auto;
+    margin: 0 1em;
+    text-align: right;
+    vertical-align: top;
+}
+
+.viewtable a{
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    border-radius: 0;
+    text-align: center;
+}
+
+.viewtable a:hover{
+    border-radius: 0;
+}
+
+.viewtable .remove, .viewtable .update{
+    padding: 0;
+    margin: 0;
+    background-color: #222;
+    text-align: center;
+}
+
+/* About page */
+
+.hero-about{
+    min-height: 70vh;
+    background-image: url('../images/hero-about.webp');
+    padding: 22vh;
+}
+
+.hero-about h1{
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+}
+
+.hero-about p{
+    width: 90%;
+    font-size: 1.5em;
+    color: #fff;
+    text-align: center;
+    margin: 1em auto;
+    padding: 0 2em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+}
+
+.hero-about a{
+    display: block;
+    width: fit-content;
+    margin: 3em auto;
+    padding: 0.5em 1.5em;
+    background-color: #39c0ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.3em;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.hero-about a:hover{
+    background-color: #008cff;
+    transform: scale(1.05);
+}
+
+.achievements{
+    width: 45%;
+    display: block;
+    margin: 2em auto;
+    padding: 3em;
+    text-align: justify;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+}
+
+.achievements h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.achievements ul{
+    list-style:disc;
+    padding-left: 5em;
+}
+
+.achievements ul li{
+    font-size: 1.1em;
+    color: #444;
+    margin-bottom: 0.5em;
+}
+
+.achievements ul li::marker{
+    color: #39c0ff;
+}
+
+.our-team{
+    width: 85%;
+    display: block;
+    margin: 2em auto;
+    padding: 2em;
+    text-align: justify;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    border-top: 1px solid #e4dbd1;
+}
+
+.our-team h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.team-member{
+    display: inline-block;
+    width: 30%;
+    margin: 1em;
+    padding: 1.5em 1em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    vertical-align: top;
+}
+
+.team-member img{
+    width: 50%;
+    height: auto;
+    border-radius: 0.5em;
+    margin-bottom: 1em;
+    box-shadow: 1px 0px 7px rgba(0, 0, 0, 0.8);
+}
+
+.our-team h3{
+    font-size: 1.3em;
+    color: #39c0ff;
+    margin-bottom: 0.5em;
+}
+
+.our-team h5{
+    font-size: 1.1em;
+    color: #444;
+    margin-bottom: 0.5em;
+}
+
+.our-team p{
+    font-size: 1.1em;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Contact Page*/
+
+.contact-intro{
+    width: 50%;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+}
+
+.contact-intro h1{
+    font-size: 2em;
+    color: #333;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.contact-intro p{
+    font-size: 1.2em;
+    color: #444;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.contact-form{
+    width: 50%;
+    margin: 2em auto;
+    padding: 1em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+}
+
+.contact-form form{
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1em 2em;
+    background-color: #ebeae8;
+    border-radius: 0.4em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.contact-form form label{
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #2f4c4d;
+}
+
+.contact-form form input,
+.contact-form form textarea{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+}
+
+.contact-form form input[type="submit"]{
+    width: 30%;
+    display: block;
+    background-color: #39c0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0.5em auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.contact-form form input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+.contact-info{
+    width: 60%;
+    min-height: 50vh;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    border-top: 1px solid #e4dbd1;
+}
+
+.contact-info h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.contact-left{
+    display: inline-block;
+    width: 40%;
+    min-height: 30vh;
+    padding: 1em;
+    vertical-align: top;
+    background-color: #ebeae8;
+    border-radius: 0.4em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    vertical-align: top;
+}
+
+.contact-left p{
+    font-size: 1.1em;
+    color: #444;
+    line-height: 1.6;
+}
+
+.contact-right{
+    display: inline-block;
+    width: 55%;
+    min-height: 30vh;
+    padding: 0 2em;
+    vertical-align: top;
+}
+
+.contact-right iframe{
+    width: 100%;
+    display: block;
+    min-height: 30vh;
+    border: none;
+    border-radius: 0.4em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Equipment Page */
+.weights-bars, .strenght-machines, .conditioning-equipment, .cardio-equipment{
+    width: 80%;
+    display: block;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    border-bottom: 1px solid #e4dbd1;
+}
+
+.weights-bars h1, .strenght-machines h1, .conditioning-equipment h1, .cardio-equipment h1{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.weights-bars h2, .strenght-machines h2, .conditioning-equipment h2, .cardio-equipment h2{
+    font-size: 1.5em;
+    color: #333;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.equipment-item{
+    display: inline-block;
+    width: 17%;
+    margin: 1em;
+    padding: 1.5em 1em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    vertical-align: top;
+}
+
+.equipment-item img{
+    width: 100%;
+    height: auto;
+    border-radius: 0.5em;
+    margin-bottom: 0.5em;
+    box-shadow: 1px 0px 7px rgba(0, 0, 0, 0.8);
+}
+
+/* Timetable page */
+
+.class-availability{
+    width: 60%;
+    display: block;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+}
+
+.class-availability h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.class-availability p{
+    font-size: 1.3em;
+    color: #444;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 2em;
+}
+
+.class-availability table{
+    width: 60%;
+    border-collapse: collapse;
+    margin: 1em auto;
+}
+
+.class-descriptions{
+    width: 80%;
+    display: block;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    border-top: 1px solid #e4dbd1;
+}
+
+.class-descriptions h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.class-descriptions h3{
+    font-size: 1.2em;
+    color: #333;
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+
+.class-cards{
+    display: inline-block;
+    width: 30%;
+    margin: 1em;
+    padding: 0.5em 0;
+    background-color: #e6e4e1;
+    border-radius: 0.4em;
+    text-align: center;
+    vertical-align: top;
+    box-shadow: 1px 0px 7px rgba(0, 0, 0, 0.8);
+}
+
+.class-cards p{
+    font-size: 1em;
+    padding: 0 1em;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 0.5em;
+}
+
+.class-cards img{
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5em;
+}
+
+.book-trainer{
+    width: 70%;
+    display: block;
+    margin: 2em auto;
+    padding: 2em;
+    background-color: #fffdfa;
+    border-radius: 0.4em;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.visible{
+    display: block;
+}
+
+.invisible{
+    display: none;
+}
+
+.book-trainer h2{
+    font-size: 2em;
+    color: #39c0ff;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.book-trainer form{
+    display: block;
+    width: 50%;
+    margin: 0 auto;
+    padding: 1em 2em;
+}
+
+.book-trainer form label{
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+    color: #2f4c4d;
+    text-align: left;
+}
+
+.book-trainer form input,
+.book-trainer form select{
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #b9b9b9;
+    border-radius: 0.3em;
+    font-size: 1em;
+}
+
+.book-trainer form input[type="submit"]{
+    width: 30%;
+    display: block;
+    background-color: #39c0ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 0.5em auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.book-trainer form input[type="submit"]:hover{
+    background-color: #008cff;
+}
+
+.trainer-card{
+    display: inline-block;
+    width: 20%;
+    margin: 1em;
+    padding: 0.5em 0;
+    border-radius: 0.4em;
+    text-align: center;
+    vertical-align: top;
+    background-color: #ebeae7;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}   
+
+.trainer-card img{
+    width: 70%;
+    height: auto;
+    border-radius: 0.5em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.trainer-card h3{
+    font-size: 1.5em;
+    color: #111;
+    text-align: center;
+    margin-bottom: 0.5em;
+    text-transform: capitalize;
+}
+
+@media (max-width: 768px) {
+
+    .wrapper{
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .content{
+        width: 100%;
+        padding: .5em;
+        min-height: auto    ;
+    }
+
+    .header{
+        width: 100%;
+        padding: 1em;
+        position: relative;
+    }
+
+    .header h1{
+        width: 40%;
+        text-align: right;
+        margin: 0 auto;
+        padding: 0;
+        font-size: 2.2em;
+    }
+
+    .header nav ul li{
+        display: block;
+        text-align: left;
+        padding: 0.5em 1em;
+    }
+
+    .header nav form{
+        width: 80%;
+    }
+
+    .header nav form label{
+        display: block;
+        text-align: center;
+    }
+
+    .header nav input[type="text"],
+    .header nav input[type="password"],
+    .header nav select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .header nav{
+        display: none;
+    }
+
+    .toggle-label{
+        width: 20%;
+        display: block;
+        position: absolute;
+        top: 1.5em;
+        left: 1em;
+        padding-right: 1em;
+        cursor: pointer;
+        font-size: 2.5em;
+        color: #333;
+    }
+
+    #menu-toggle:checked ~ nav{
+        display: block;
+    }
+
+    .hero, .hero-about{
+        padding: 1em 2em;
+        min-height: auto;
+    }
+
+    .hero h1, .hero-about h1{
+        font-size: 2.2em;
+        text-align: left;
+    }
+
+    .hero p, .hero-about p{
+        width: 100%;
+        text-align: justify;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 1.2em;
+    }
+
+    .intro, .achievements{
+        width: 90%;
+        padding: 2em;
+    }
+
+    .intro h2, .achievements h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .intro p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+    .achievements ul{
+        padding: 0;
+        font-size: 1em;
+    }
+
+    .achievements ul li{
+        margin-bottom: 0.5em;
+    }
+
+    .services{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .service-item{
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 1em;
+    }
+
+    .our-team{
+        width: 90%;
+        padding: 2em;
+    }
+
+    .our-team h2{
+        font-size: 1.8em;
+    }
+
+    .team-member{
+        width: 100%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .weights-bars, .strenght-machines, .conditioning-equipment, .cardio-equipment{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .equipment-item{
+        display: block;
+        width: 95%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .equipment-item img{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .equipment-item h2{
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+    .equipment-item p{
+        font-size: 1em;
+        color: #444;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .class-availability, .class-descriptions{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .class-availability h2, .class-descriptions h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .class-availability p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+
+    .class-availability table, .class-descriptions table{
+        width: 100%;
+        margin: 1em auto;
+    }
+    
+    .class-cards{
+        display: block;
+        width: 95%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+   .book-trainer{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .book-trainer h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .trainer-card{
+        display: block;
+        width: 70%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .trainer-card img{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .book-trainer form{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .book-trainer form label{
+        text-align: left;
+    }
+
+    .book-trainer form input,
+    .book-trainer form select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .book-trainer form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .contact-intro, .contact-form, .contact-info{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .contact-intro h1, .contact-info h2{
+        font-size: 1.8em;
+        text-align: center;
+    }
+
+    .contact-intro p, .contact-info p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+    .contact-form form{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .contact-form form label{
+        text-align: left;
+    }
+
+    .contact-form form input,
+    .contact-form form textarea{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .contact-form form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .contact-left, .contact-right{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+    }
+
+    .contact-right iframe{
+        width: 100%;
+        height: 300px;
+    }
+    
+    footer{
+        padding: 2em;
+    }
+
+    .footer-links-left,
+    .social-media-right,
+    .footer-center{
+        width: 100%;
+        margin: 1em auto;
+        text-align: center;
+    }
+
+    .client-dashboard, .admin-dashboard{ 
+        width: 100%;
+        padding: 0em;
+        margin: 0 auto;
+        box-shadow: none;
+    }
+
+    .client-dashboard h2, .admin-dashboard h2{
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+    .client-dashboard a{
+        width: 80%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 1.1em;
+    }
+
+    .client-dashboard p, .admin-dashboard p{
+        font-size: 0.9em;
+        text-align: center;
+    }
+
+    .class-list, .routine-list{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .viewtable{
+        width: 100%;
+        font-size: 0.7em;
+    }
+
+    .viewtable th, .viewtable td{
+        padding: 0.3em;
+    }
+
+    .viewtable a{
+        padding: 0.3em;
+        font-size: 0.8em;
+    }
+
+    .trainer-workout{
+        width: 100%;
+        padding: 0;
+        margin: 0 auto;
+        box-shadow: none;
+    }
+
+    .trainer-workout-left, .trainer-workout-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+        font-size: 0.9em;
+    }
+
+    .trainer-workout-left form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+    }
+
+    .trainer-workout-left form label{
+        text-align: left;
+    }
+
+    .trainer-workout-left form input,
+    .trainer-workout-left form select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .trainer-workout-left form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .trainer-workout-right a{
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 0.9em;
+    }
+
+    .admin-dashboard a, .trainer-workout-right a, .assignator a{
+    max-width: 100%;
+    margin-top: 3em;
+    font-size: 0.9em;
+    }
+
+    .trainer-client-workout{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .trainer-client-workout table{
+        width: 100%;
+        font-size: 0.8em;
+    }
+
+    .trainer-client-workout table th, .trainer-client-workout table td{
+        padding: 0.3em;
+    }
+
+    .trainer-class-client{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .trainer-class-left, .trainer-client-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .trainer-client-right h4{
+        font-size: 1.2em;
+        margin-bottom: 0.5em;
+    }
+
+    .trainer-client-right h5{
+        font-size: 1em;
+        margin-bottom: 0.3em;
+    }
+
+    .admin-create{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }   
+
+    .admin-create h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .admin-create button{
+        display: block;
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 1em;
+    }
+
+    .admin-create form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 0.9em;
+    }
+
+    .admin-create form label{
+        text-align: left;
+    }
+
+    .admin-create form input,
+    .admin-create form select,
+    .admin-create form textarea{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .admin-create form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .user-creation{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }
+
+    .user-creation h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .client-creation-left, .staff-creation-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .class-creation, .workout-creation{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }
+    
+    .assignator{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+        font-size: 0.9em;
+    }
+
+    .assignator h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .assign-trainer-left, .assign-client-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .assign-trainer-left form, .assign-client-right form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 1200px){
+    .wrapper{
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .content{
+        width: 100%;
+        padding: .5em;
+        min-height: auto    ;
+    }
+
+    .header{
+        width: 100%;
+        padding: 1em;
+        position: relative;
+    }
+
+    .header h1{
+        width: 40%;
+        text-align: right;
+        margin: 0 auto;
+        padding: 0;
+        font-size: 2.2em;
+    }
+
+    .header nav ul li{
+        display: block;
+        text-align: left;
+        padding: 0.5em 1em;
+    }
+
+    .header nav form{
+        width: 80%;
+    }
+
+    .header nav form label{
+        display: block;
+        text-align: center;
+    }
+
+    .header nav input[type="text"],
+    .header nav input[type="password"],
+    .header nav select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .header nav{
+        display: none;
+    }
+
+    .header .toggle-label{
+        width: 20%;
+        display: block;
+        position: absolute;
+        top: 0.5em;
+        left: 1em;
+        padding-right: 1em;
+        cursor: pointer;
+        font-size: 2.1em;
+        color: #333;
+    }
+
+    #menu-toggle:checked ~ nav{
+        display: block;
+    }
+
+    .hero, .hero-about{
+        padding: 1em 2em;
+        min-height: auto;
+    }
+
+    .hero h1, .hero-about h1{
+        font-size: 2.2em;
+        text-align: left;
+    }
+
+    .hero p, .hero-about p{
+        width: 100%;
+        text-align: justify;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 1.2em;
+    }
+
+    .intro, .achievements{
+        width: 90%;
+        padding: 2em;
+    }
+
+    .intro h2, .achievements h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .intro p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+    .achievements ul{
+        padding: 0;
+        font-size: 1em;
+    }
+
+    .achievements ul li{
+        margin-bottom: 0.5em;
+    }
+
+    .services{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .service-item{
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 1em;
+    }
+
+    .our-team{
+        width: 90%;
+        padding: 2em;
+    }
+
+    .our-team h2{
+        font-size: 1.8em;
+    }
+
+    .team-member{
+        width: 100%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .weights-bars, .strenght-machines, .conditioning-equipment, .cardio-equipment{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .equipment-item{
+        display: block;
+        width: 95%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .equipment-item img{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .equipment-item h2{
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+    .equipment-item p{
+        font-size: 1em;
+        color: #444;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .class-availability, .class-descriptions{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .class-availability h2, .class-descriptions h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .class-availability p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+
+    .class-availability table, .class-descriptions table{
+        width: 100%;
+        margin: 1em auto;
+    }
+    
+    .class-cards{
+        display: block;
+        width: 95%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+   .book-trainer{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .book-trainer h2{
+        font-size: 1.8em;
+        text-align: left;
+    }
+
+    .trainer-card{
+        display: block;
+        width: 70%;
+        margin: 1em auto;
+        padding: 1em;
+    }
+
+    .trainer-card img{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .book-trainer form{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .book-trainer form label{
+        text-align: left;
+    }
+
+    .book-trainer form input,
+    .book-trainer form select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .book-trainer form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .contact-intro, .contact-form, .contact-info{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .contact-intro h1, .contact-info h2{
+        font-size: 1.8em;
+        text-align: center;
+    }
+
+    .contact-intro p, .contact-info p{
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+    .contact-form form{
+        width: 90%;
+        padding: 1em;
+    }
+
+    .contact-form form label{
+        text-align: left;
+    }
+
+    .contact-form form input,
+    .contact-form form textarea{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .contact-form form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .contact-left, .contact-right{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+    }
+
+    .contact-right iframe{
+        width: 100%;
+        height: 300px;
+    }
+    
+    footer{
+        padding: 2em;
+    }
+
+    .footer-links-left,
+    .social-media-right,
+    .footer-center{
+        width: 100%;
+        margin: 1em auto;
+        text-align: center;
+    }
+
+    .client-dashboard, .admin-dashboard{ 
+        width: 100%;
+        padding: 0em;
+        margin: 0 auto;
+        box-shadow: none;
+    }
+
+    .client-dashboard h2, .admin-dashboard h2{
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+    .client-dashboard a{
+        width: 80%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 1.1em;
+    }
+
+    .client-dashboard p, .admin-dashboard p{
+        font-size: 0.9em;
+        text-align: center;
+    }
+
+    .class-list, .routine-list{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .viewtable{
+        width: 100%;
+        font-size: 0.7em;
+    }
+
+    .viewtable th, .viewtable td{
+        padding: 0.3em;
+    }
+
+    .viewtable a{
+        padding: 0.3em;
+        font-size: 0.8em;
+    }
+
+    .trainer-workout{
+        width: 100%;
+        padding: 0;
+        margin: 0 auto;
+        box-shadow: none;
+    }
+
+    .trainer-workout-left, .trainer-workout-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+        font-size: 0.9em;
+    }
+
+    .trainer-workout-left form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+    }
+
+    .trainer-workout-left form label{
+        text-align: left;
+    }
+
+    .trainer-workout-left form input,
+    .trainer-workout-left form select{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .trainer-workout-left form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .trainer-workout-right a{
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 0.9em;
+    }
+
+    .admin-dashboard a, .trainer-workout-right a, .assignator a{
+    max-width: 100%;
+    margin-top: 3em;
+    font-size: 0.9em;
+    }
+
+    .trainer-client-workout{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .trainer-client-workout table{
+        width: 100%;
+        font-size: 0.8em;
+    }
+
+    .trainer-client-workout table th, .trainer-client-workout table td{
+        padding: 0.3em;
+    }
+
+    .trainer-class-client{
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+    }
+
+    .trainer-class-left, .trainer-client-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .trainer-client-right h4{
+        font-size: 1.2em;
+        margin-bottom: 0.5em;
+    }
+
+    .trainer-client-right h5{
+        font-size: 1em;
+        margin-bottom: 0.3em;
+    }
+
+    .admin-create{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }   
+
+    .admin-create h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .admin-create button{
+        display: block;
+        width: 100%;
+        margin: 0.5em auto;
+        padding: 0.5em 1em;
+        font-size: 1em;
+    }
+
+    .admin-create form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 0.9em;
+    }
+
+    .admin-create form label{
+        text-align: left;
+    }
+
+    .admin-create form input,
+    .admin-create form select,
+    .admin-create form textarea{
+        width: 90%;
+        margin: 0.5em auto;
+    }
+
+    .admin-create form input[type="submit"]{
+        width: 60%;
+        margin: 0.5em auto;
+    }
+
+    .user-creation{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }
+
+    .user-creation h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .client-creation-left, .staff-creation-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .class-creation, .workout-creation{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+    }
+    
+    .assignator{
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 1em auto;
+        box-shadow: none;
+        font-size: 0.9em;
+    }
+
+    .assignator h2{
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .assign-trainer-left, .assign-client-right{
+        display: block;
+        width: 100%;
+        padding: 0em;
+        margin: 0.5em 0;
+    }
+
+    .assign-trainer-left form, .assign-client-right form{
+        width: 100%;
+        padding: 1em;
+        margin: 0 auto;
+        font-size: 0.9em;
+    }
+}
